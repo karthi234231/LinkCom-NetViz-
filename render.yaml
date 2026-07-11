@@ -1,0 +1,13 @@
+# render.yaml
+services:
+  - type: web
+    name: netviz-linkedin-categorizer
+    runtime: python
+    repo: https://github.com/karthi234231/LinkCom-NetViz-.git
+    plan: free
+    branch: main
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run streamlit.py --server.port 10000
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.0
